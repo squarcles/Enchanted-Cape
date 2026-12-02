@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "enchantedcape_modern",
+  "version": "1.0.0",
+  "environment": "client",
+  "mixins": [
+    {
+      "config": "capeglint.modern.mixins.json",
+      "environment": "client"
+    }
+  ]
+}

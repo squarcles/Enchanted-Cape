@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "squarcles.project.capeglint.legacy.mixin",
+  "plugin": "squarcles.project.capeglint.VersionMixinPlugin$Legacy",
+  "compatibilityLevel": "JAVA_21",
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

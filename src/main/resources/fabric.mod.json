@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "enchantedcape",
+  "version": "${version}",
+  "name": "Enchanted Cape",
+  "description": "Makes you able to add the glint to your cape.",
+  "authors": [
+    "Squarcles",
+    "Claude Opus 5.5"
+  ],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/capeglint/icon.png",
+  "environment": "client",
+  "mixins": [
+    {
+      "config": "capeglint.legacy.mixins.json",
+      "environment": "client"
+    },
+    {
+      "config": "capeglint.modern.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": ">=1.21.11 <26.4",
+    "java": ">=21"
+  }
+}

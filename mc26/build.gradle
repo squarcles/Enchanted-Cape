@@ -1,0 +1,22 @@
+plugins {
+    id 'net.fabricmc.fabric-loom'
+}
+
+base {
+    archivesName = 'cape-glint-mc26'
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.modern_minecraft_version}"
+    implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    compileOnly project(':common')
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(25)
+    disableAutoTargetJvm()
+}
+
+tasks.withType(JavaCompile).configureEach {
+    it.options.release.set(21)
+}
